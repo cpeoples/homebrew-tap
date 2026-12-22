@@ -3,8 +3,8 @@ class AnsibleSecurityScanner < Formula
 
   desc "Static security scanner (SAST) for Ansible playbooks, roles, and collections"
   homepage "https://github.com/cpeoples/ansible-security-scanner"
-  url "https://files.pythonhosted.org/packages/ed/cd/173510684eca8c26dce1202d8db4960499bba7a64fd54589e418c6e997e0/ansible_security_scanner-0.1.44.tar.gz"
-  sha256 "15951135422b2fd2d6db2a88b18b50fa97124ba6e8a831831fc7f327dc3ed099"
+  url "https://files.pythonhosted.org/packages/8f/0c/190e0bc10e8bd8be9f7c4e418c55f56a27bd98203691f46f03576eb8c715/ansible_security_scanner-0.1.45.tar.gz"
+  sha256 "f687ec3d670ba26a886f2526b72dbbeed1c0dcb17c6d536cc4750fe5490986b6"
   license "Apache-2.0"
 
   depends_on "libyaml"
